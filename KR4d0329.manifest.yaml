@@ -1,0 +1,64 @@
+canonical_identifier: bkk:krp/KR4d0329/v1
+canonical_location: https://kanripo.org/bkk/KR4d0329/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 默齋遺稿
+  date: '2015-08-25 00:04:42.196952'
+  source:
+    repository: kanripo
+    path: KR4d0329
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR4d0329_000.yaml, hash: 'sha256:7d6df30cc1eb9b163ce7182fa5fef9e7c0a275f4e191613d2459ac981414b58c'}
+  - {seq: 1, filename: KR4d0329_001.yaml, hash: 'sha256:3397b5b460db3876835c3aa59cf6ecd9836d79f11420af8807e67b468fbd3f20'}
+  - {seq: 2, filename: KR4d0329_002.yaml, hash: 'sha256:47433f31942399840668d6639e3ccd94272833bd49924e69544d15d91ebd0786'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4d0329_000.markers.yaml, hash: 'sha256:7dda2918e55c231f89456cf64be5cf409344585a8a49b4a6aeedc97b0f09cf65'}
+  - {seq: 1, role: markers, filename: assets/KR4d0329_001.markers.yaml, hash: 'sha256:dc77622b0f5dfeb0b4297ad48875f34b2d0ab8f2bb784bb0bcf0ebf20b1aa34b'}
+  - {seq: 2, role: markers, filename: assets/KR4d0329_002.markers.yaml, hash: 'sha256:2e49d3463437c39fd732a03afef3228dfd05ef82a489c8e5166390a472e58a3c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4d0329_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 363
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4d0329_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 2533
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4d0329_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 10853
+  label: 卷下
+  type: section
+  level: 1
+hash: sha256:32d9c60eda464c198fd7203371c33df1994aba01131b181974c8b5c6c327b5a6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

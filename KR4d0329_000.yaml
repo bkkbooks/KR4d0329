@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4d0329/krp/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書集部四
+  hash: sha256:feea65c2c5f7b24c3923896ddfefeaca5f2adb12a64602844adb735e91a1782a
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4d0329_WYG_000-1a, image: WYG1178/WYG1178-0365a.png}
+body:
+  text: 默齊遺稿别集類三宋提要臣等謹按默齊遺稿二卷宋游九言撰九言字誠之建陽人由古田尉知光化縣充荆鄂宣武參謀官端平中特贈直龍圖閣諡文靖其集宋史藝文志不著録此本為浙江鮑氏知不足齊所藏凡詩一卷文一卷厲鶚宋詩紀事録九言詩四首其前二首即採之此集然所載金陵外野廢寺一首云池塘淡日蒹葭冷籬落西風橘柚黃此本淡日作淡月橘柚黃作橘柚香聽鄭三彈雙韻子歌一首云眼前猶聽舊歌詞此本作眼中猶有漢威儀均字句小異蓋傳寫者不一本也其餘美人倚樓圖一首溪上一首則均為集中所不載鶚從詩家鼎臠録入而此本之末鮑氏又從劉大彬茅山志補録詞三首從曹學佺宋詩選及檇李詩繫諸書補録詩六首疑此本亦由掇拾而成故搜采有所未及歟其詩格不甚高而時有晚唐遺韻不涉于生硬􅒎丫其義靈廟迎享送神曲序記台州司戶滕膺拒方臘之亂甚詳亦足以補史之闕也乾隆四十三年四月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:2ae25b13f14459b157b855f48bf09b2995876862bab824983a37e16c0d6aeac2
+metadata:
+  title: 默齋遺稿
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-25 00:04:42.196952'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR4d0329/KR4d0329_000.txt
+hash: sha256:7d6df30cc1eb9b163ce7182fa5fef9e7c0a275f4e191613d2459ac981414b58c
